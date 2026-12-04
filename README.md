@@ -6,22 +6,6 @@
 
 🚀 Tenho interesse em desenvolvimento de software, criação de aplicações e soluções tecnológicas.
 
-## 🛠️ Tecnologias e ferramentas
-
-**Linguagens de programação**
-
-- Python
-- JavaScript
-- C++
-
-**Desenvolvimento**
-
-- HTML
-- CSS
-- Flutter
-
-**Ferramentas**
-
 
 ## 🛠️ Tecnologias e ferramentas
 
