@@ -22,11 +22,27 @@
 
 **Ferramentas**
 
-- Git
-- GitHub
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens e desenvolvimento
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,flutter" />
+</p>
+
+### Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
+
+### Conhecimentos complementares
+
 - Microsoft Excel
 - Microsoft Word
 - Microsoft PowerPoint
+
 
 ## 📂 Projetos em destaque
 
