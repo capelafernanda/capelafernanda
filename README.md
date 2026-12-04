@@ -1,16 +1,59 @@
-## Hi there 👋
+# Olá! Eu sou a Fernanda Capela 👩‍💻
 
-<!--
-**capelafernanda/capelafernanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade Cândido Mendes (UCAM), atualmente no 3º período.
 
-Here are some ideas to get you started:
+💻 Estou construindo minha trajetória na área de tecnologia, desenvolvendo projetos acadêmicos e pessoais para aprimorar meus conhecimentos em programação e desenvolvimento de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Tenho interesse em desenvolvimento de software, criação de aplicações e soluções tecnológicas.
+
+## 🛠️ Tecnologias e ferramentas
+
+**Linguagens de programação**
+
+- Python
+- JavaScript
+- C++
+
+**Desenvolvimento**
+
+- HTML
+- CSS
+- Flutter
+
+**Ferramentas**
+
+- Git
+- GitHub
+- Microsoft Excel
+- Microsoft Word
+- Microsoft PowerPoint
+
+## 📂 Projetos em destaque
+
+### 🔹 Bússola – Controle Financeiro
+
+Aplicativo desenvolvido em Flutter para gerenciamento de receitas, despesas e metas financeiras.
+
+### 🔹 Hackathon Petronect – Conexão Ancestral
+
+Participação em desafio de inovação tecnológica com duração de 72 horas. Fiquei responsável pelo desenvolvimento do dashboard da solução, trabalhando de forma colaborativa com a equipe.
+
+### 🔹 Minhas Despesas
+
+Projeto desenvolvido utilizando JavaScript.
+
+### 🔹 Meu Primeiro Site
+
+Projeto de desenvolvimento web utilizando HTML, CSS e JavaScript.
+
+## 🎯 Objetivo profissional
+
+Busco uma oportunidade de estágio em Tecnologia da Informação, especialmente na área de Desenvolvimento de Sistemas, para colocar meus conhecimentos em prática, aprender novas tecnologias e contribuir com projetos e soluções inovadoras.
+
+## 🔗 Onde me encontrar
+
+- GitHub: [@capelafernanda](https://github.com/capelafernanda)
+
+---
+
+⭐ Obrigada por visitar meu perfil!
