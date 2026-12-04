@@ -1,24 +1,24 @@
+
 # Olá! Eu sou a Fernanda Capela 👩‍💻
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade Cândido Mendes (UCAM), atualmente no 3º período.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na UCAM, atualmente no 3º período.
 
-💻 Estou construindo minha trajetória na área de tecnologia, desenvolvendo projetos acadêmicos e pessoais para aprimorar meus conhecimentos em programação e desenvolvimento de sistemas.
+💻 Desenvolvedora em formação, criando projetos acadêmicos e pessoais.
 
-🚀 Tenho interesse em desenvolvimento de software, criação de aplicações e soluções tecnológicas.
-
+🚀 Tenho interesse em desenvolvimento de software e soluções tecnológicas.
 
 ## 🛠️ Tecnologias e ferramentas
 
 ### Linguagens e desenvolvimento
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,flutter" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,flutter" alt="Tecnologias" />
 </p>
 
 ### Ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github" />
+  <img src="https://skillicons.dev/icons?i=git,github" alt="Git e GitHub" />
 </p>
 
 ### Conhecimentos complementares
@@ -27,16 +27,19 @@
 - Microsoft Word
 - Microsoft PowerPoint
 
-
 ## 📂 Projetos em destaque
 
 ### 🔹 Bússola – Controle Financeiro
 
 Aplicativo desenvolvido em Flutter para gerenciamento de receitas, despesas e metas financeiras.
 
+[Ver projeto no GitHub](https://github.com/capelafernanda/Bussola)
+
 ### 🔹 Hackathon Petronect – Conexão Ancestral
 
-Participação em desafio de inovação tecnológica com duração de 72 horas. Fiquei responsável pelo desenvolvimento do dashboard da solução, trabalhando de forma colaborativa com a equipe.
+Participação em desafio de inovação tecnológica com duração de 72 horas. Responsável pelo desenvolvimento do dashboard da solução, em colaboração com a equipe.
+
+[Ver projeto no GitHub](https://github.com/capelafernanda/HACKATHON-PETRONECT)
 
 ### 🔹 Minhas Despesas
 
@@ -44,11 +47,18 @@ Projeto desenvolvido utilizando JavaScript.
 
 ### 🔹 Meu Primeiro Site
 
-Projeto de desenvolvimento web utilizando HTML, CSS e JavaScript.
+Desenvolvimento web utilizando HTML, CSS e JavaScript.
 
 ## 🎯 Objetivo profissional
 
-Busco uma oportunidade de estágio em Tecnologia da Informação, especialmente na área de Desenvolvimento de Sistemas, para colocar meus conhecimentos em prática, aprender novas tecnologias e contribuir com projetos e soluções inovadoras.
+Busco uma oportunidade de estágio em Tecnologia da Informação, especialmente em Desenvolvimento de Sistemas, para aplicar meus conhecimentos, aprender novas tecnologias e contribuir com soluções tecnológicas.
+
+## 🔗 Onde me encontrar
+
+- [GitHub](https://github.com/capelafernanda)
+
+⭐ Obrigada por visitar meu perfil!
+e contribuir com projetos e soluções inovadoras.
 
 ## 🔗 Onde me encontrar
 
